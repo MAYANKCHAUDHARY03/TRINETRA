@@ -1,0 +1,2 @@
+# Optional development-time vulnerability scanner. Not required at runtime.
+pip-audit==2.10.1
